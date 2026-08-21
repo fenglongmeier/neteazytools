@@ -1,0 +1,35 @@
+{
+  "name": "netease-music-search",
+  "pluginName": "网易云搜歌",
+  "version": "1.0.0",
+  "description": "智能识别剪贴板歌曲名称，一键自动打开网易云音乐进行精准搜索",
+  "author": "Antigravity",
+  "main": "index.html",
+  "preload": "preload.js",
+  "logo": "logo.png",
+  "pluginSetting": {
+    "single": true,
+    "height": 544
+  },
+  "features": [
+    {
+      "code": "netease_search",
+      "explain": "在网易云音乐中搜索剪贴板或指定歌曲",
+      "cmds": [
+        {
+          "type": "over",
+          "label": "网易云搜歌",
+          "minLength": 1,
+          "maxLength": 200,
+          "exclude": "/^\\s*$/"
+        },
+        "网易云",
+        "网易云搜歌",
+        "搜歌",
+        "163",
+        "music",
+        "wy"
+      ]
+    }
+  ]
+}

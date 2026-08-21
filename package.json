@@ -1,0 +1,18 @@
+{
+  "name": "netease-music-search",
+  "version": "1.0.0",
+  "description": "uTools 插件：智能识别剪贴板中的歌曲名并在网易云音乐中搜索",
+  "main": "index.html",
+  "scripts": {
+    "test": "node test_api.js"
+  },
+  "keywords": [
+    "utools",
+    "utools-plugin",
+    "netease",
+    "cloudmusic",
+    "music-search"
+  ],
+  "author": "Antigravity",
+  "license": "MIT"
+}
